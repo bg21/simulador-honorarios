@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Simulador Contábil</title>
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- jQuery Mask Plugin CSS (se necessário) -->
+    <style>
+        .simulador-card-esquerda, .simulador-card-direita {
+            padding: 20px;
+            margin-bottom: 20px;
+            border: 1px solid #ddd;
+            border-radius: 8px;
+        }
+        .dinheiro {
+            font-size: 32px;
+            font-weight: bold;
+            color: #28a745;
+            margin: 20px 0;
+        }
+        .dinheiro .inline {
+            display: inline;
+        }
+        .diferenca {
+            color: #28a745;
+            font-weight: bold;
+            margin: 15px 0;
+        }
+        .btn_theme_primary {
+            background-color: #007bff;
+            color: white;
+            padding: 12px 30px;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            text-decoration: none;
+            display: inline-block;
+            margin-top: 20px;
+        }
+        .btn_theme_primary:hover {
+            background-color: #0056b3;
+            color: white;
+        }
+        .form-group {
+            margin-bottom: 15px;
+        }
+    </style>
+</head>
+<body>
+    <div class="container mt-5">
+<form role="form" id="simulador-form" method="post" action="https://www.nacionalcontabilidade.com.br/simulador/abertura_simulador#pag-interna">
+    <div class="row">
+        <div class="col-md-12 col-lg-6 font-work-medium wow slideInRight">
+            <div class="card simulador-card-esquerda">
+              <div class="row">
+                <div class="col-md-3 form-group">
+                    <label for="estado">Estado:</label>
+                    <select class="form-control" name="txt_estado" id="txt_estado">
+                       <option value="">Estado</option>
+                        <option value="AC">AC</option> 
+                        <option value="AL">AL</option> 
+                        <option value="AM">AM</option> 
+                        <option value="AP">AP</option> 
+                        <option value="BA">BA</option> 
+                        <option value="CE">CE</option> 
+                        <option value="DF">DF</option> 
+                        <option value="ES">ES</option> 
+                        <option value="GO">GO</option> 
+                        <option value="MA">MA</option> 
+                        <option value="MT">MT</option> 
+                        <option value="MS">MS</option> 
+                        <option value="MG">MG</option> 
+                        <option value="PA">PA</option> 
+                        <option value="PB">PB</option> 
+                        <option value="PR">PR</option> 
+                        <option value="PE">PE</option> 
+                        <option value="PI">PI</option> 
+                        <option value="RJ">RJ</option> 
+                        <option value="RN">RN</option> 
+                        <option value="RO">RO</option> 
+                        <option value="RS">RS</option> 
+                        <option value="RR">RR</option> 
+                        <option value="SC">SC</option> 
+                        <option value="SE">SE</option> 
+                        <option value="SP">SP</option> 
+                        <option value="TO">TO</option> 
+                    </select>
+                </div>
+                <div class="col-md-9 form-group">
+                    <label for="tipo_servico">Tipo de atividade da sua empresa:</label>
+                    <select class="form-control" name="tipo_servico" id="tipo_servico">
+                        <option value="">Selecione</option>
+                                                          <option value="1">MEI</option>
+                                                          <option value="2">Micro Empresa - ME</option>
+                                                          <option value="3">Empresa de Pequeno Porte - EPP</option>
+                                                    </select>
+                </div>
+              </div>
+              <div class="form-group row">
+                <div class="col-md-6">
+                    <label for="qtd_socios">Qtd. de Sócios:</label>
+                    <select id="qtd_socios" name="qtd_socios" class="form-control">
+                                                        <option value="1">1</option>
+                                                        <option value="2">2</option>
+                                                        <option value="3">3</option>
+                                                        <option value="4">4</option>
+                                                        <option value="5">5</option>
+                                                        <option value="6">6</option>
+                                                        <option value="7">7</option>
+                                                        <option value="8">8</option>
+                                                        <option value="9">9</option>
+                                                        <option value="10">10</option>
+                                                        <option value="11">11</option>
+                                                        <option value="12">12</option>
+                                                        <option value="13">13</option>
+                                                        <option value="14">14</option>
+                                                        <option value="15">15</option>
+                                                        <option value="16">16</option>
+                                                        <option value="17">17</option>
+                                                        <option value="18">18</option>
+                                                        <option value="19">19</option>
+                                                        <option value="20">20</option>
+                                                        <option value="21">21</option>
+                                                        <option value="22">22</option>
+                                                        <option value="23">23</option>
+                                                        <option value="24">24</option>
+                                                        <option value="25">25</option>
+                                                        <option value="26">26</option>
+                                                        <option value="27">27</option>
+                                                        <option value="28">28</option>
+                                                        <option value="29">29</option>
+                                                        <option value="30">30</option>
+                                                        <option value="31">31</option>
+                                                        <option value="32">32</option>
+                                                        <option value="33">33</option>
+                                                        <option value="34">34</option>
+                                                        <option value="35">35</option>
+                                                        <option value="36">36</option>
+                                                        <option value="37">37</option>
+                                                        <option value="38">38</option>
+                                                        <option value="39">39</option>
+                                                        <option value="40">40</option>
+                                                        <option value="41">41</option>
+                                                        <option value="42">42</option>
+                                                        <option value="43">43</option>
+                                                        <option value="44">44</option>
+                                                        <option value="45">45</option>
+                                                        <option value="46">46</option>
+                                                        <option value="47">47</option>
+                                                        <option value="48">48</option>
+                                                        <option value="49">49</option>
+                                                        <option value="50">50</option>
+                                                    </select>
+                </div>
+                <div class="col-md-6">
+                    <label for="qtd_empregados">Qtd. de Empregados:</label>
+                    <select id="qtd_empregados" name="qtd_empregados" class="form-control">
+                      <option value="0">0</option>
+                      <option value="1">1</option>
+                      <option value="2">2</option>
+                      <option value="3">3</option>
+                      <option value="4">4</option>
+                      <option value="5">5</option>
+                      <option value="6">6</option>
+                      <option value="7">7</option>
+                      <option value="8">8</option>
+                      <option value="9">9</option>
+                      <option value="10">10</option>
+                      <option value="15">Até 15</option>
+                      <option value="20">Até 20</option>
+                      <option value="25">Até 25</option>
+                      <option value="30">Até 30</option>
+                      <option value="35">Até 35</option>
+                      <option value="40">Até 40</option>
+                      <option value="45">Até 45</option>
+                      <option value="50">Até 50</option>
+                      <option value="100">Até 100</option>
+                      <option value="150">Até 150</option>
+                      <option value="200">Até 200</option>
+                      <option value="250">Até 250</option>
+                      <option value="300">Até 300</option>
+                      <option value="350">Até 350</option>
+                      <option value="400">Até 400</option>
+                      <option value="450">Até 450</option>
+                      <option value="500">Até 500</option>
+                      <option value="550">Até 550</option>
+                      <option value="600">Até 600</option>
+                      <option value="650">Até 650</option>
+                      <option value="700">Até 700</option>
+                      <option value="750">Até 750</option>
+                      <option value="800">Até 800</option>
+                      <option value="850">Até 850</option>
+                      <option value="900">Até 900</option>
+                      <option value="950">Até 950</option>
+                      <option value="1000">Até 1000</option>
+                    </select>
+                </div>
+              </div>
+              <div class="form-group row">
+                <div class="col-md-12">
+                    <label for="faturamento">Faturamento mensal</label>
+                    <select id="faturamento" name="faturamento" class="form-control">
+                      <option value='1'>MEI - R$ 81.000,00</option><option value='2'>ME - Até 120.000,00</option><option value='3'>ME - De 120.000,01 a 240.000,00</option><option value='4'>ME - De 240.000,01 a 360.000,00</option><option value='5'>EPP - De 360.000,01 a 720.000,00</option><option value='6'>EPP - De 720.000,01 a 1.800.000,00</option>                            </select>
+                </div>
+              </div>
+              <div class="row">
+                <div class="col-md-12 form-group">
+                    <label for="valor_contabilidade">Quanto você gasta de contabilidade hoje?</label>
+                    <input type="text" class="form-control simulador-money-mask toCalculate" name="valor_contabilidade" id="valor_contabilidade">
+                </div>
+              </div>
+            </div>
+        </div>
+
+        <div class="col-md-12 col-lg-6 wow slideInRight">
+            <div class="card simulador-card-direita">
+                <div class="form-group">
+                    <div class="text-center">
+                        <p>Seu orçamento é de:</p>
+                        <div class="dinheiro">
+                            <p class="inline">R$</p>
+                             <p class="inline" id="preco_orcamento"></p>
+                        </div>
+                        <p>Você irá economizar:</p>
+                        <input type="hidden" name="preco_orcamento_hidden" id="preco_orcamento_hidden" value="" />
+                        <p class="diferenca" style="font-size: 27px"></p>
+                        <a class="btn btn-lg btn_theme_primary" id="btnSubmit" title="Abrir Empresa">Abrir Empresa</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>    
+</form>
+    </div>
+
+    <!-- jQuery -->
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    <!-- jQuery Mask Plugin -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery.mask/1.14.16/jquery.mask.min.js"></script>
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <!-- Script do simulador -->
+    <script src="script.js"></script>
+</body>
+</html>
